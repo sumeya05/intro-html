@@ -1,0 +1,21 @@
+.men{
+    background-color: cyan;
+}
+.women{
+    background-color: chocolate;
+}
+#xervi{
+    color: blue;
+}
+
+.heading{
+    font-weight: bold;
+    font-size: large;
+    color: blueviolet;
+}
+
+.text{
+    font-weight: normal;
+    font-size: large;
+    color: darkgreen;
+}
